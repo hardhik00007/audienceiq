@@ -1,3 +1,4 @@
+deployed website link :- https://audience-iq-web-production.up.railway.app/
 # Audience IQ 3.0
 
 **Brand intelligence that remembers.** A local-first social media strategy workspace built with Next.js, FastAPI, SQLite, Groq-compatible chat completions, Hindsight persistent memory, and optional BAND agent collaboration.
