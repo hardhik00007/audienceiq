@@ -1,0 +1,14 @@
+# Copy to agent_config.yaml. Register each agent at https://app.band.ai/agents
+# Keep the real file private; never commit API keys.
+strategist:
+  agent_id: "PASTE_STRATEGY_LEAD_AGENT_ID"
+  api_key: "PASTE_STRATEGY_LEAD_API_KEY"
+audience_analyst:
+  agent_id: "PASTE_AUDIENCE_ANALYST_AGENT_ID"
+  api_key: "PASTE_AUDIENCE_ANALYST_API_KEY"
+memory_researcher:
+  agent_id: "PASTE_MEMORY_RESEARCHER_AGENT_ID"
+  api_key: "PASTE_MEMORY_RESEARCHER_API_KEY"
+evidence_critic:
+  agent_id: "PASTE_EVIDENCE_CRITIC_AGENT_ID"
+  api_key: "PASTE_EVIDENCE_CRITIC_API_KEY"
