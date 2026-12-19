@@ -1,3 +1,4 @@
+import os
 import csv, io, json, hashlib
 from datetime import datetime, timedelta, date
 from importlib.util import find_spec
@@ -14,7 +15,7 @@ from .agents import SYSTEM, specialist_review
 from .config import GROQ_API_KEY, GROQ_MODEL, GROQ_BASE_URL, BAND_WEBHOOK_URL
 
 app = FastAPI(title="Audience IQ API", version="3.1.0", description="Memory-powered social media intelligence")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000","http://127.0.0.1:3000"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000","http://127.0.0.1:3000",*[o.strip() for o in os.getenv("CORS_ORIGINS","").split(",") if o.strip()]], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 
 
 def dup_guard(brand_id, kind, raw_bytes, force=False):
